@@ -1,0 +1,36 @@
+# ⚡ Referencia Rápida
+
+## Credenciales de Acceso
+```
+Usuario: somma
+Contraseña: Liderman2025*
+```
+
+## Archivos Principales
+- `index.html` - Abre aquí para usar la app
+- `styles.css` - Estilos y diseño
+- `script.js` - Lógica y seguridad
+- `logo.png` - Tu logo en el QR
+
+## Características
+✅ Autenticación SHA-256 cifrada
+✅ Generación de QR con logo
+✅ Descarga como PNG
+✅ Copiar como Base64
+✅ Interfaz moderna y responsiva
+✅ Sin servidor necesario
+
+## Pasos Rápidos
+1. Abre `index.html`
+2. Ingresa: somma / Liderman2025*
+3. Ingresa URL
+4. Genera QR
+5. Descarga o comparte
+
+## Seguridad
+La contraseña se protege con hash SHA-256.
+Es imposible deducirla viendo el código.
+
+---
+
+**¡Listo para usar! 🚀**

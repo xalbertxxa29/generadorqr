@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Códigos QR</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Modal de Autenticación -->
+    <div id="authModal" class="auth-modal">
+        <div class="auth-card">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo" class="auth-logo">
+            </div>
+            <h1>Acceso Seguro</h1>
+            <p class="auth-subtitle">Ingresa tus credenciales</p>
+            
+            <form id="authForm" class="auth-form">
+                <div class="form-group">
+                    <label for="username">Usuario:</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        placeholder="Usuario"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Contraseña:</label>
+                    <div class="password-input-group">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            placeholder="Contraseña"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <button type="button" class="toggle-password" id="togglePassword">👁️</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">Iniciar Sesión</button>
+            </form>
+
+            <div id="authError" class="auth-error"></div>
+            
+            <div class="copyright-auth">
+                <p>Diseñado y creado por <strong>Juan Solís</strong></p>
+                <p>Derechos reservados © 2025</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal (Oculto hasta autenticación) -->
+    <div id="mainContent" class="main-content" style="display: none;">
+    <div class="container">
+        <div class="card">
+            <h1>Generador de Códigos QR</h1>
+            <p class="subtitle">Ingresa un enlace y genera tu código QR</p>
+            
+            <div class="input-group">
+                <input 
+                    type="url" 
+                    id="urlInput" 
+                    placeholder="https://ejemplo.com"
+                    class="url-input"
+                >
+                <button id="generateBtn" class="btn-generate">Generar QR</button>
+            </div>
+
+            <div id="qrContainer" class="qr-container"></div>
+
+            <div id="downloadGroup" class="download-group" style="display: none;">
+                <button id="downloadBtn" class="btn-download">Descargar QR</button>
+            </div>
+
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <div class="info-box">
+            <h2>¿Cómo funciona?</h2>
+            <ol>
+                <li>Ingresa la URL completa (incluye https://)</li>
+                <li>Haz clic en "Generar QR"</li>
+                <li>Escanea el código con tu teléfono</li>
+                <li>Serás redirigido automáticamente al enlace</li>
+            </ol>
+            
+            <div class="copyright-footer">
+                <p>Diseñado y creado por <strong>Juan Solís</strong></p>
+                <p>Derechos reservados © 2025</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Botón de Salir -->
+    <button id="logoutBtn" class="btn-logout" style="display: none;">Cerrar Sesión</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
